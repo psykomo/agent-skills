@@ -57,7 +57,8 @@ one turn.**
   Introduction → Literature Review → Methods → Results → Discussion →
   Conclusion).
 - **Long sections (>1,200 words):** Split cleanly at natural subsections (e.g.,
-  *Methods — Participants & Design*, then *Methods — Statistical Analysis*) so
+  *Methods — Participants & Design*, then *Methods — Statistical Analysis*)—or
+  at paragraph boundaries into evenly balanced parts if no subheadings exist—so
   editing quality does not degrade mid-section.
 - **Single excerpt / short draft:** If the user pastes a single paragraph or
   short passage with no sections, edit it directly without forcing a
